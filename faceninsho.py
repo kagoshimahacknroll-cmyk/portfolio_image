@@ -5,7 +5,7 @@ face_cascade = cv2.CascadeClassifier(cv2.data.haarcascades + 'haarcascade_fronta
 
 # テストしたい画像ファイルのパスを指定してください
 # 例: 'sample_data/california_housing_train.csv' のような既存のファイルを使用するか、画像をアップロードしてパスを指定します
-image_path = '/content/drive/MyDrive/IT的なこと/faceninsho/model_14.png' # ここを実際の画像ファイルのパスに置き換えてください
+image_path = 'model_14.png' # ここを実際の画像ファイルのパスに置き換えてください
 
 # 画像を読み込む
 img = cv2.imread(image_path)
